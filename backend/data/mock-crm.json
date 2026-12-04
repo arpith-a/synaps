@@ -1,0 +1,16 @@
+[
+  {
+    "id": "customer-001",
+    "name": "Demo Customer",
+    "status": "New",
+    "amount": 1000,
+    "notes": ""
+  },
+  {
+    "id": "customer-002",
+    "name": "Example Account",
+    "status": "Pending",
+    "amount": 2500,
+    "notes": ""
+  }
+]

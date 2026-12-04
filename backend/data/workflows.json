@@ -1,0 +1,237 @@
+[
+  {
+    "id": "39767e27-359b-4655-a6f9-a6744f8d8168",
+    "name": "Email-to-CRM Upload",
+    "description": "Upload email attachments to CRM",
+    "status": "approved",
+    "trigger": {
+      "application": "Gmail",
+      "event": "email_open"
+    },
+    "actions": [
+      {
+        "action": "download_attachment",
+        "order": 1,
+        "application": "Chrome"
+      },
+      {
+        "action": "upload_document",
+        "order": 2,
+        "application": "MockCRM"
+      }
+    ],
+    "requiredIntegrations": [
+      "Gmail",
+      "MockCRM"
+    ],
+    "createdAt": "2026-09-26T13:08:23.627Z",
+    "approvedAt": "2026-09-26T14:41:48.872Z"
+  },
+  {
+    "id": "5f3ac62a-9e44-4422-8f11-d4eaf4d307e2",
+    "name": "Test",
+    "description": "",
+    "status": "discovered",
+    "trigger": {
+      "application": "A",
+      "event": "b"
+    },
+    "actions": [
+      {
+        "action": "x",
+        "order": 1,
+        "application": "A"
+      }
+    ],
+    "requiredIntegrations": [
+      "A"
+    ],
+    "createdAt": "2026-09-26T13:44:09.416Z"
+  },
+  {
+    "name": "Update Opportunity and Attach Document",
+    "description": "This workflow updates an opportunity record and attaches a document.",
+    "trigger": {
+      "application": "Salesforce",
+      "event": "record_viewed",
+      "description": "The user views the opportunity record."
+    },
+    "actions": [
+      {
+        "order": 1,
+        "application": "Salesforce",
+        "action": "view_opportunity",
+        "description": "View the opportunity details",
+        "sourceEventIds": [
+          "2fd610ef-2516-4bc9-8377-81b8cc21c206"
+        ]
+      },
+      {
+        "order": 2,
+        "application": "Salesforce",
+        "action": "upload_document",
+        "description": "Upload a document related to the opportunity",
+        "sourceEventIds": [
+          "80d616c6-4e25-49e1-a4df-8c8e9cff7995"
+        ]
+      },
+      {
+        "order": 3,
+        "application": "Salesforce",
+        "action": "update_opportunity",
+        "description": "Update the opportunity with invoice information",
+        "sourceEventIds": [
+          "3b08ea52-dee1-4480-b94f-75b068417bb2"
+        ]
+      }
+    ],
+    "applications": [
+      "Salesforce"
+    ],
+    "requiredIntegrations": [
+      {
+        "application": "Salesforce",
+        "capability": "file_upload",
+        "preferredMethod": "api"
+      }
+    ],
+    "dataFlow": [
+      {
+        "from": "Salesforce",
+        "to": "Salesforce",
+        "data": "opportunity record, document metadata"
+      }
+    ],
+    "confidence": 0.85,
+    "sourceEventIds": [
+      "2fd610ef-2516-4bc9-8377-81b8cc21c206",
+      "80d616c6-4e25-49e1-a4df-8c8e9cff7995",
+      "3b08ea52-dee1-4480-b94f-75b068417bb2"
+    ],
+    "id": "4a03210f-cffe-44ae-a75c-ed86daef8126",
+    "createdAt": "2026-09-26T14:46:38.656Z",
+    "status": "discovered"
+  },
+  {
+    "name": "Process Invoice Payment",
+    "description": "Automate the process of syncing an invoice received in Gmail with a Salesforce opportunity.",
+    "trigger": {
+      "application": "Chrome",
+      "event": "tab_activated",
+      "description": "User activated a Chrome tab, likely navigating to a relevant page."
+    },
+    "actions": [
+      {
+        "order": 1,
+        "application": "Gmail",
+        "action": "sync_message",
+        "description": "Sync an invoice message from Gmail to the workflow.",
+        "sourceEventIds": [
+          "c540c0a5-8203-484d-8130-1fb2d53647cb"
+        ]
+      }
+    ],
+    "applications": [
+      "Chrome",
+      "Gmail",
+      "Salesforce"
+    ],
+    "requiredIntegrations": [
+      {
+        "application": "Salesforce",
+        "capability": "sync_opportunity",
+        "preferredMethod": "api"
+      }
+    ],
+    "dataFlow": [
+      {
+        "from": "Gmail",
+        "to": "Salesforce",
+        "data": "Invoice message details"
+      }
+    ],
+    "confidence": 0.85,
+    "sourceEventIds": [
+      "c540c0a5-8203-484d-8130-1fb2d53647cb",
+      "182b41a6-3bb0-445d-9930-fb6d04304364"
+    ],
+    "id": "8203ec7a-aff8-4183-9b96-43bde44a6204",
+    "createdAt": "2026-09-26T19:43:26.477Z",
+    "status": "discovered"
+  },
+  {
+    "name": "Invoice Processing Workflow",
+    "description": "Workflow to process an invoice received from a customer and update relevant records in Salesforce.",
+    "trigger": {
+      "application": "Gmail",
+      "event": "message_synced",
+      "description": "An invoice is received and synced from Gmail."
+    },
+    "actions": [
+      {
+        "order": 1,
+        "application": "Gmail",
+        "action": "sync_message",
+        "description": "Syncs an invoice email received in Gmail.",
+        "sourceEventIds": [
+          "182b41a6-3bb0-445d-9930-fb6d04304364",
+          "26d35042-1178-4a34-b9b3-57fd04006587"
+        ]
+      },
+      {
+        "order": 2,
+        "application": "Mock CRM",
+        "action": "record_synced",
+        "description": "Updates the CRM with customer information.",
+        "sourceEventIds": [
+          "5d917c99-85b8-4ee6-919d-369b9fa060b4"
+        ]
+      },
+      {
+        "order": 3,
+        "application": "Salesforce",
+        "action": "record_synced",
+        "description": "Updates the Opportunity record in Salesforce.",
+        "sourceEventIds": [
+          "182b41a6-3bb0-445d-9930-fb6d04304364",
+          "26d35042-1178-4a34-b9b3-57fd04006587",
+          "84fb93cd-c149-4333-8ee4-404cc6803d43"
+        ]
+      }
+    ],
+    "applications": [
+      "Gmail",
+      "Mock CRM",
+      "Salesforce"
+    ],
+    "requiredIntegrations": [
+      {
+        "application": "Salesforce",
+        "capability": "sync opportunity records",
+        "preferredMethod": "api"
+      }
+    ],
+    "dataFlow": [
+      {
+        "from": "Gmail",
+        "to": "Mock CRM",
+        "data": "customer information"
+      },
+      {
+        "from": "Gmail",
+        "to": "Salesforce",
+        "data": "invoice details and customer information"
+      }
+    ],
+    "confidence": 0.85,
+    "sourceEventIds": [
+      "182b41a6-3bb0-445d-9930-fb6d04304364",
+      "26d35042-1178-4a34-b9b3-57fd04006587",
+      "5d917c99-85b8-4ee6-919d-369b9fa060b4",
+      "84fb93cd-c149-4333-8ee4-404cc6803d43"
+    ],
+    "id": "cba9b21e-6b3c-4c04-a08e-14f7338341f5",
+    "createdAt": "2026-09-27T05:17:31.865Z",
+    "status": "discovered"
+  }
+]

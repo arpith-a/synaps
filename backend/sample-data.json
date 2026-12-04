@@ -1,0 +1,57 @@
+[
+  {
+    "application": "Gmail",
+    "eventType": "app_open",
+    "pageTitle": "Gmail - Inbox",
+    "url": "https://mail.google.com/mail/u/0/#inbox",
+    "metadata": {
+      "browser": "Chrome",
+      "accountEmail": "arpith@example.com"
+    }
+  },
+  {
+    "application": "Gmail",
+    "eventType": "email_open",
+    "pageTitle": "RE: Q3 Sales Report - Final Version",
+    "url": "https://mail.google.com/mail/u/0/#inbox/18a3f5c2d1e",
+    "metadata": {
+      "sender": "manager@company.com",
+      "subject": "RE: Q3 Sales Report - Final Version",
+      "hasAttachment": true,
+      "attachmentName": "Q3_Sales_Report.pdf"
+    }
+  },
+  {
+    "application": "Chrome",
+    "eventType": "file_download",
+    "pageTitle": "Downloads",
+    "url": "",
+    "metadata": {
+      "fileName": "Q3_Sales_Report.pdf",
+      "fileSize": "2.4MB",
+      "downloadPath": "C:\\Users\\arpith\\Downloads\\Q3_Sales_Report.pdf"
+    }
+  },
+  {
+    "application": "MockCRM",
+    "eventType": "app_open",
+    "pageTitle": "MockCRM - Dashboard",
+    "url": "https://crm.example.com/dashboard",
+    "metadata": {
+      "module": "Contacts",
+      "loggedInUser": "arpith"
+    }
+  },
+  {
+    "application": "MockCRM",
+    "eventType": "file_upload",
+    "pageTitle": "MockCRM - Upload Document",
+    "url": "https://crm.example.com/contacts/1042/documents/upload",
+    "metadata": {
+      "fileName": "Q3_Sales_Report.pdf",
+      "contactId": "1042",
+      "contactName": "Acme Corp",
+      "documentCategory": "Reports"
+    }
+  }
+]

@@ -1,0 +1,108 @@
+[
+  {
+    "id": "evt-a1",
+    "timestamp": "2026-09-26T09:00:00.000Z",
+    "application": "Gmail",
+    "eventType": "email_opened",
+    "pageTitle": "RE: September Invoice #INV-4821 - Acme Corp",
+    "url": "https://mail.google.com/mail/u/0/#inbox/19a2c7e1f4d",
+    "metadata": {
+      "messageId": "msg-a1-abc",
+      "threadId": "thread-inv-4821",
+      "sender": "billing@acmecorp.com",
+      "recipients": ["finance@mycompany.com"],
+      "subject": "September Invoice #INV-4821",
+      "bodyText": "Dear Team,\n\nPlease find attached the invoice for September services. The total amount due is $12,450.00 for the consulting engagement. Payment terms are Net 30.\n\nPlease process at your earliest convenience.\n\nBest regards,\nAccounts Receivable\nAcme Corp",
+      "attachments": [
+        {
+          "filename": "Invoice_INV-4821_September.pdf",
+          "mimeType": "application/pdf",
+          "sizeBytes": 245000
+        }
+      ]
+    }
+  },
+  {
+    "id": "evt-a2",
+    "timestamp": "2026-09-26T09:02:30.000Z",
+    "application": "Gmail",
+    "eventType": "attachment_downloaded",
+    "pageTitle": "RE: September Invoice #INV-4821 - Acme Corp",
+    "url": "https://mail.google.com/mail/u/0/#inbox/19a2c7e1f4d",
+    "metadata": {
+      "messageId": "msg-a1-abc",
+      "attachmentFilename": "Invoice_INV-4821_September.pdf",
+      "downloadPath": "C:\\Users\\finance\\Downloads\\Invoice_INV-4821_September.pdf"
+    }
+  },
+  {
+    "id": "evt-a3",
+    "timestamp": "2026-09-26T09:05:15.000Z",
+    "application": "Salesforce",
+    "eventType": "record_viewed",
+    "pageTitle": "Acme Corp - Account Detail",
+    "url": "https://mycompany.my.salesforce.com/001XXXXXXXXXXXX",
+    "metadata": {
+      "objectType": "Account",
+      "recordId": "001XXXXXXXXXXXX",
+      "recordName": "Acme Corp",
+      "fields": {
+        "Industry": "Technology",
+        "AnnualRevenue": 5000000,
+        "AccountStatus": "Active"
+      }
+    }
+  },
+  {
+    "id": "evt-a4",
+    "timestamp": "2026-09-26T09:07:45.000Z",
+    "application": "Salesforce",
+    "eventType": "record_viewed",
+    "pageTitle": "Acme Corp Consulting Engagement - Opportunity",
+    "url": "https://mycompany.my.salesforce.com/006XXXXXXXXXXXX",
+    "metadata": {
+      "objectType": "Opportunity",
+      "recordId": "006XXXXXXXXXXXX",
+      "recordName": "Acme Corp Consulting Engagement",
+      "fields": {
+        "StageName": "Closed Won",
+        "Amount": 150000,
+        "CloseDate": "2026-06-15"
+      }
+    }
+  },
+  {
+    "id": "evt-a5",
+    "timestamp": "2026-09-26T09:10:00.000Z",
+    "application": "Salesforce",
+    "eventType": "file_uploaded",
+    "pageTitle": "Upload Document - Acme Corp",
+    "url": "https://mycompany.my.salesforce.com/001XXXXXXXXXXXX/documents",
+    "metadata": {
+      "objectType": "ContentDocument",
+      "parentRecordId": "001XXXXXXXXXXXX",
+      "parentRecordName": "Acme Corp",
+      "fileName": "Invoice_INV-4821_September.pdf",
+      "fileSize": "245 KB",
+      "category": "Invoices"
+    }
+  },
+  {
+    "id": "evt-a6",
+    "timestamp": "2026-09-26T09:12:30.000Z",
+    "application": "Salesforce",
+    "eventType": "record_updated",
+    "pageTitle": "Acme Corp Consulting Engagement - Opportunity",
+    "url": "https://mycompany.my.salesforce.com/006XXXXXXXXXXXX",
+    "metadata": {
+      "objectType": "Opportunity",
+      "recordId": "006XXXXXXXXXXXX",
+      "recordName": "Acme Corp Consulting Engagement",
+      "changedFields": {
+        "LastInvoiceDate": "2026-09-26",
+        "LastInvoiceAmount": 12450,
+        "InvoiceStatus": "Received"
+      }
+    }
+  }
+]

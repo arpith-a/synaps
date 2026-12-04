@@ -1,0 +1,7 @@
+node_modules/
+.env
+
+# OAuth & Encrypted Integration Secrets
+data/integration-tokens.json
+data/integration-tokens.json.tmp
+*.credentials.json

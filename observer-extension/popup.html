@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WorkFlowOS Observer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">
+        <span class="icon">⚡</span>
+        <h1>WorkFlowOS</h1>
+      </div>
+      <div id="statusBadge" class="badge stopped">Stopped</div>
+    </div>
+
+    <div class="session-box">
+      <div class="label">Session ID</div>
+      <div id="sessionIdText" class="session-id">No active session</div>
+    </div>
+
+    <div class="actions">
+      <button id="toggleBtn" class="btn btn-primary">Start Recording</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat-item">
+        <span class="stat-label">Events Sent</span>
+        <span id="eventCount" class="stat-value">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Queued (Offline)</span>
+        <span id="queueCount" class="stat-value">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Backend Link</span>
+        <span id="backendStatus" class="stat-value status-online">Connected</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Batch Flush</span>
+        <span id="flushStatus" class="stat-value">Auto (3s)</span>
+      </div>
+    </div>
+
+    <button id="clearQueueBtn" class="btn btn-secondary" style="display: none;">Clear Offline Queue</button>
+
+    <div class="privacy-note">
+      <span class="shield">🛡️</span>
+      <span><strong>Privacy Guaranteed:</strong> Passwords, form inputs, and personal keystrokes are never recorded.</span>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

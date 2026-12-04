@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "WorkFlowOS Observer",
+  "version": "1.0.0",
+  "description": "Passive, privacy-first browser activity observer for WorkFlowOS.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "http://127.0.0.1:3000/*",
+    "https://mail.google.com/*",
+    "https://*.salesforce.com/*",
+    "https://*.force.com/*"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WorkFlowOS Observer"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://localhost/*",
+        "http://127.0.0.1/*",
+        "https://mail.google.com/*",
+        "https://*.salesforce.com/*",
+        "https://*.force.com/*"
+      ],
+      "js": ["content-script.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+[
+  {
+    "id": "d5880641-8233-4caa-8a88-73047f11ac8c",
+    "timestamp": "2026-09-26T14:42:24.169Z",
+    "application": "Gmail",
+    "eventType": "email_opened",
+    "pageTitle": "RE: September Invoice #INV-4821 - Acme Corp",
+    "url": "https://mail.google.com/mail/u/0/#inbox/19a2c7e1f4d",
+    "metadata": {
+      "messageId": "msg-a1-abc",
+      "threadId": "thread-inv-4821",
+      "sender": "billing@acmecorp.com",
+      "recipients": [
+        "finance@mycompany.com"
+      ],
+      "subject": "September Invoice #INV-4821",
+      "bodyText": "Dear Team,\n\nPlease find attached the invoice for September services. The total amount due is $12,450.00 for the consulting engagement. Payment terms are Net 30.\n\nPlease process at your earliest convenience.\n\nBest regards,\nAccounts Receivable\nAcme Corp",
+      "attachments": [
+        {
+          "filename": "Invoice_INV-4821_September.pdf",
+          "mimeType": "application/pdf",
+          "sizeBytes": 245000
+        }
+      ]
+    }
+  },
+  {
+    "id": "3c31c196-4287-42ae-aa03-60cef798944a",
+    "timestamp": "2026-09-26T14:42:24.196Z",
+    "application": "Gmail",
+    "eventType": "attachment_downloaded",
+    "pageTitle": "RE: September Invoice #INV-4821 - Acme Corp",
+    "url": "https://mail.google.com/mail/u/0/#inbox/19a2c7e1f4d",
+    "metadata": {
+      "messageId": "msg-a1-abc",
+      "attachmentFilename": "Invoice_INV-4821_September.pdf",
+      "downloadPath": "C:\\Users\\finance\\Downloads\\Invoice_INV-4821_September.pdf"
+    }
+  },
+  {
+    "id": "b758bf7c-767a-4ddf-bdb3-efb391f00e61",
+    "timestamp": "2026-09-26T14:42:24.204Z",
+    "application": "Salesforce",
+    "eventType": "record_viewed",
+    "pageTitle": "Acme Corp - Account Detail",
+    "url": "https://mycompany.my.salesforce.com/001XXXXXXXXXXXX",
+    "metadata": {
+      "objectType": "Account",
+      "recordId": "001XXXXXXXXXXXX",
+      "recordName": "Acme Corp",
+      "fields": {
+        "Industry": "Technology",
+        "AnnualRevenue": 5000000,
+        "AccountStatus": "Active"
+      }
+    }
+  },
+  {
+    "id": "2fd610ef-2516-4bc9-8377-81b8cc21c206",
+    "timestamp": "2026-09-26T14:42:24.216Z",
+    "application": "Salesforce",
+    "eventType": "record_viewed",
+    "pageTitle": "Acme Corp Consulting Engagement - Opportunity",
+    "url": "https://mycompany.my.salesforce.com/006XXXXXXXXXXXX",
+    "metadata": {
+      "objectType": "Opportunity",
+      "recordId": "006XXXXXXXXXXXX",
+      "recordName": "Acme Corp Consulting Engagement",
+      "fields": {
+        "StageName": "Closed Won",
+        "Amount": 150000,
+        "CloseDate": "2026-06-15"
+      }
+    }
+  },
+  {
+    "id": "80d616c6-4e25-49e1-a4df-8c8e9cff7995",
+    "timestamp": "2026-09-26T14:42:24.226Z",
+    "application": "Salesforce",
+    "eventType": "file_uploaded",
+    "pageTitle": "Upload Document - Acme Corp",
+    "url": "https://mycompany.my.salesforce.com/001XXXXXXXXXXXX/documents",
+    "metadata": {
+      "objectType": "ContentDocument",
+      "parentRecordId": "001XXXXXXXXXXXX",
+      "parentRecordName": "Acme Corp",
+      "fileName": "Invoice_INV-4821_September.pdf",
+      "fileSize": "245 KB",
+      "category": "Invoices"
+    }
+  },
+  {
+    "id": "3b08ea52-dee1-4480-b94f-75b068417bb2",
+    "timestamp": "2026-09-26T14:42:24.236Z",
+    "application": "Salesforce",
+    "eventType": "record_updated",
+    "pageTitle": "Acme Corp Consulting Engagement - Opportunity",
+    "url": "https://mycompany.my.salesforce.com/006XXXXXXXXXXXX",
+    "metadata": {
+      "objectType": "Opportunity",
+      "recordId": "006XXXXXXXXXXXX",
+      "recordName": "Acme Corp Consulting Engagement",
+      "changedFields": {
+        "LastInvoiceDate": "2026-09-26",
+        "LastInvoiceAmount": 12450,
+        "InvoiceStatus": "Received"
+      }
+    }
+  },
+  {
+    "id": "7216f860-1441-44bc-958b-3295e21d9260",
+    "timestamp": "2026-09-27T00:00:00.000Z",
+    "receivedAt": "2026-09-26T19:13:39.523Z",
+    "application": "Chrome",
+    "eventType": "page_navigated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "Gmail - Inbox",
+    "url": "https://mail.google.com",
+    "metadata": {
+      "safeField": "normal-value"
+    },
+    "sessionId": "test-session-123"
+  },
+  {
+    "id": "0f31f17c-7c23-4f56-aeab-9f09ec239aba",
+    "timestamp": "2026-09-26T19:13:55.069Z",
+    "receivedAt": "2026-09-26T19:13:55.069Z",
+    "application": "Chrome",
+    "eventType": "page_navigated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "https://salesforce.com",
+    "metadata": {
+      "tabId": 1
+    },
+    "sessionId": "sess-abc"
+  },
+  {
+    "id": "dbbf768c-5fea-4758-9937-d77b57519e21",
+    "timestamp": "2026-09-26T19:13:55.069Z",
+    "receivedAt": "2026-09-26T19:13:55.069Z",
+    "application": "Chrome",
+    "eventType": "element_clicked",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tag": "BUTTON",
+      "label": "Edit Account"
+    },
+    "sessionId": "sess-abc"
+  },
+  {
+    "id": "a5d1d6c3-af94-4d9f-beeb-110013851d1e",
+    "timestamp": "2026-09-26T19:14:12.289Z",
+    "receivedAt": "2026-09-26T19:14:12.289Z",
+    "application": "Gmail",
+    "eventType": "message_synced",
+    "source": "gmail_api",
+    "eventKind": "application_data",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "subject": "Important update"
+    },
+    "sourceEventKey": "gmail:demo-acc:msg-001"
+  },
+  {
+    "id": "d8e36866-48b3-464c-baa0-2b73805b8b68",
+    "timestamp": "2026-09-26T19:14:12.345Z",
+    "receivedAt": "2026-09-26T19:14:12.345Z",
+    "application": "Gmail",
+    "eventType": "message_synced",
+    "source": "gmail_api",
+    "eventKind": "application_data",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {},
+    "sourceEventKey": "gmail:demo-acc:msg-002"
+  },
+  {
+    "id": "e029c891-6d4c-45f7-950b-18b2e881450d",
+    "timestamp": "2026-09-26T19:16:14.249Z",
+    "receivedAt": "2026-09-26T19:16:14.249Z",
+    "application": "Gmail",
+    "eventType": "element_clicked",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "Gmail - Inbox",
+    "url": "https://mail.google.com/mail/u/0/#inbox",
+    "metadata": {
+      "label": "Download Attachment",
+      "tag": "BUTTON",
+      "role": "button"
+    },
+    "sessionId": "7d5e4933-28ad-48b9-bc1f-82ffbcf23cb1"
+  },
+  {
+    "id": "6bcc414b-daeb-4568-b0fe-ea8545f99eab",
+    "timestamp": "2026-09-26T19:16:23.500Z",
+    "receivedAt": "2026-09-26T19:16:23.500Z",
+    "application": "Salesforce",
+    "eventType": "form_field_interacted",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "Salesforce - Login",
+    "url": "https://login.salesforce.com",
+    "metadata": {
+      "fieldType": "password",
+      "valueCaptured": false,
+      "tag": "INPUT"
+    },
+    "sessionId": "7d5e4933-28ad-48b9-bc1f-82ffbcf23cb1"
+  },
+  {
+    "id": "b302ba84-e2ef-4ecb-b8b9-308506f6b841",
+    "timestamp": "2026-09-26T19:17:45.372Z",
+    "receivedAt": "2026-09-26T19:17:45.372Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 0
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "2687575d-39c3-4c12-96d7-43181627c571",
+    "timestamp": "2026-09-26T19:17:45.372Z",
+    "receivedAt": "2026-09-26T19:17:45.372Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 1
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "69c226c1-ca89-437c-bc47-87437c7e2f6d",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 2
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "49224f5c-64e9-4d7c-a519-c5eaac368bf4",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 3
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "1b7c60c7-1fc3-44e7-9a45-5b25cabc2c10",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 4
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "b9d708b6-e49d-49dd-af63-b358c499d7dd",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 5
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "85feb0c7-8869-4ce7-b5ff-f245585a4fdb",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 6
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "6a75f685-f4c6-4367-89a5-afd7fe6de3e1",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 7
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "b900c529-5469-4473-b0db-8e835b957f7f",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 8
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "b2d2ce63-a8c3-4e8d-b629-105d1f9f9d62",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 9
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "78029d0b-0c4d-4e56-8131-771454a6858f",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 10
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "55ff1e4b-90ef-4765-86c6-a1a7ec737fcb",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 11
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "4e3c9544-800a-4117-b0ac-94d1f847577e",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 12
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "c540c0a5-8203-484d-8130-1fb2d53647cb",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 13
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "id": "182b41a6-3bb0-445d-9930-fb6d04304364",
+    "timestamp": "2026-09-26T19:17:45.373Z",
+    "receivedAt": "2026-09-26T19:17:45.373Z",
+    "application": "Chrome",
+    "eventType": "tab_activated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "tabIndex": 14
+    },
+    "sessionId": "batch-test-session"
+  },
+  {
+    "application": "Gmail",
+    "eventType": "message_synced",
+    "source": "gmail_api",
+    "eventKind": "application_data",
+    "syncId": "sync-test-99",
+    "sourceEventKey": "gmail:finance@work.com:test-sync-101",
+    "timestamp": "2026-09-26T19:23:31.902Z",
+    "pageTitle": "Invoice from Acme",
+    "url": "https://mail.google.com/mail/u/0/#inbox/test-sync-101",
+    "metadata": {
+      "messageId": "test-sync-101",
+      "threadId": "th-101",
+      "sender": "billing@acme.com",
+      "recipients": [
+        "finance@work.com"
+      ],
+      "subject": "Invoice from Acme",
+      "bodyText": "Payment received.",
+      "bodyTruncated": false,
+      "dateHeader": "",
+      "internalDate": "1790450611902",
+      "attachments": []
+    }
+  },
+  {
+    "application": "Salesforce",
+    "eventType": "record_synced",
+    "source": "salesforce_api",
+    "eventKind": "application_data",
+    "syncId": "sf-sync-uuid-99",
+    "sourceEventKey": "salesforce:00DXX000000demo:Opportunity:006XX000000abc1:2026-09-26T19-27-59-892Z",
+    "timestamp": "2026-09-26T19:27:59.892Z",
+    "pageTitle": "Opportunity: Q3 Enterprise License",
+    "url": "https://demo.my.salesforce.com/006XX000000abc1",
+    "metadata": {
+      "objectType": "Opportunity",
+      "recordId": "006XX000000abc1",
+      "recordName": "Q3 Enterprise License",
+      "lastModifiedDate": "2026-09-26T19:27:59.892Z",
+      "fields": {
+        "Id": "006XX000000abc1",
+        "Name": "Q3 Enterprise License",
+        "StageName": "Proposal/Price Quote",
+        "Amount": 75000,
+        "LastModifiedDate": "2026-09-26T19:27:59.892Z"
+      }
+    }
+  },
+  {
+    "id": "3ad675f6-0136-4345-a5c0-d4ef456f7a10",
+    "timestamp": "2026-09-26T19:56:01.698Z",
+    "receivedAt": "2026-09-26T19:56:01.698Z",
+    "application": "Chrome",
+    "eventType": "page_navigated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "Gmail - Inbox",
+    "url": "https://mail.google.com",
+    "metadata": {
+      "tab": "inbox"
+    }
+  },
+  {
+    "id": "26d35042-1178-4a34-b9b3-57fd04006587",
+    "timestamp": "2026-09-26T19:56:01.699Z",
+    "receivedAt": "2026-09-26T19:56:01.699Z",
+    "application": "Chrome",
+    "eventType": "element_clicked",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "Gmail - Customer Request",
+    "url": "https://mail.google.com/mail/u/0/#inbox/FMfcg",
+    "metadata": {
+      "tag": "BUTTON",
+      "label": "Download Attachment"
+    }
+  },
+  {
+    "id": "5d917c99-85b8-4ee6-919d-369b9fa060b4",
+    "timestamp": "2026-09-26T19:56:01.699Z",
+    "receivedAt": "2026-09-26T19:56:01.699Z",
+    "application": "Mock CRM",
+    "eventType": "record_synced",
+    "source": "mock_crm",
+    "eventKind": "application_data",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "recordId": "customer-001",
+      "objectType": "Customer"
+    }
+  },
+  {
+    "id": "387795c4-7d8d-408f-adaa-e3bad78a7ec2",
+    "timestamp": "2026-09-27T04:42:34.924Z",
+    "receivedAt": "2026-09-27T04:42:34.924Z",
+    "application": "Chrome",
+    "eventType": "page_navigated",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "Gmail - Inbox",
+    "url": "https://mail.google.com",
+    "metadata": {
+      "tab": "inbox"
+    }
+  },
+  {
+    "id": "0694bfcd-b79d-437b-be76-3cff1d9a3d23",
+    "timestamp": "2026-09-27T04:42:34.926Z",
+    "receivedAt": "2026-09-27T04:42:34.926Z",
+    "application": "Chrome",
+    "eventType": "element_clicked",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "Gmail - Customer Request",
+    "url": "https://mail.google.com/mail/u/0/#inbox/FMfcg",
+    "metadata": {
+      "tag": "BUTTON",
+      "label": "Download Attachment"
+    }
+  },
+  {
+    "id": "84fb93cd-c149-4333-8ee4-404cc6803d43",
+    "timestamp": "2026-09-27T04:42:34.926Z",
+    "receivedAt": "2026-09-27T04:42:34.926Z",
+    "application": "Mock CRM",
+    "eventType": "record_synced",
+    "source": "mock_crm",
+    "eventKind": "application_data",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "recordId": "customer-001",
+      "objectType": "Customer"
+    }
+  },
+  {
+    "id": "7b9c3a8c-bf5c-4014-aa13-0210c267824a",
+    "timestamp": "2026-09-27T05:39:47.530Z",
+    "receivedAt": "2026-09-27T05:39:47.561Z",
+    "application": "Chrome",
+    "eventType": "observer_started",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "sessionStarted": "5314ac78-1936-4b96-984d-c4006f738c13"
+    },
+    "sessionId": "5314ac78-1936-4b96-984d-c4006f738c13"
+  },
+  {
+    "id": "8770b117-073a-4a0a-802c-f2e91a8f837b",
+    "timestamp": "2026-09-27T05:41:19.880Z",
+    "receivedAt": "2026-09-27T05:41:19.890Z",
+    "application": "Chrome",
+    "eventType": "observer_stopped",
+    "source": "chrome_extension",
+    "eventKind": "user_activity",
+    "pageTitle": "",
+    "url": "",
+    "metadata": {
+      "sessionEnded": "5314ac78-1936-4b96-984d-c4006f738c13"
+    },
+    "sessionId": "5314ac78-1936-4b96-984d-c4006f738c13"
+  }
+]
